@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this paper, please cite it as below."
+title: "GAI-MUA Math: A Topos-Native Engine for Recursive Mathematical Discovery"
+abstract: "Kernel-Gated Experts and a Self-Reflective Meta-Layer. The engineering realisation of the Grothendieckian Machine."
+version: "1.0.0"
+date-released: "2026-12-02"
+license: "CC-BY-4.0"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24745118"
+    description: "Zenodo record of the paper"
+url: "https://grothendiecklab.com/gai-mua/"
+authors:
+  - family-names: Liu
+    given-names: Vincent
+    orcid: "https://orcid.org/0009-0000-8718-222X"
+    affiliation: "WiseMotif.ai"
